@@ -36,7 +36,8 @@
 }
 </script>
 <style>*,*::before,*::after{box-sizing:border-box}body{margin:0}[hidden]{display:none!important}</style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "無料ですか？", "acceptedAnswer": {"@type": "Answer", "text": "無料です。会員登録もインストールもいりません。"}}, {"@type": "Question", "name": "描いた図はどこに保存されますか？", "acceptedAnswer": {"@type": "Answer", "text": "使っているパソコンのブラウザの中に自動で保存され、サーバーには送られません。残したい図は「保存」でファイル（.json）にしてください。"}}, {"@type": "Question", "name": "CAD の代わりになりますか？", "acceptedAnswer": {"@type": "Answer", "text": "打ち合わせや改善提案で使う説明図や、簡単な図面を手早く描くためのツールです。正式な製作図面は CAD で描いてください。"}}, {"@type": "Question", "name": "スマートフォンでも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "表示はできますが、マウスとキーボードのあるパソコンで使うのがおすすめです。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "無料ですか？", "acceptedAnswer": {"@type": "Answer", "text": "無料です。会員登録もインストールもいりません。"}}, {"@type": "Question", "name": "描いた図はどこに保存されますか？", "acceptedAnswer": {"@type": "Answer", "text": "使っているパソコンのブラウザの中に自動で保存され、サーバーには送られません。残したい図は「保存」でファイル（.json）にしてください。"}}, {"@type": "Question", "name": "CAD の代わりになりますか？", "acceptedAnswer": {"@type": "Answer", "text": "打ち合わせや改善提案で使う説明図や、簡単な図面を手早く描くためのツールです。正式な製作図面は CAD で描いてください。"}}, {"@type": "Question", "name": "スマートフォンでも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "表示はできますが、マウスとキーボードのあるパソコンで使うのがおすすめです。"}}, {"@type": "Question", "name": "描いた図をほかの人に直してもらえますか？", "acceptedAnswer": {"@type": "Answer", "text": "「保存」でできる .json ファイルを渡し、相手がポンチ絵工房の「開く」で読み込めば続きを描けます。見てもらうだけなら、画像か PDF で渡すほうが手軽です。"}}, {"@type": "Question", "name": "大きく印刷するとぼやけませんか？", "acceptedAnswer": {"@type": "Answer", "text": "PNG は大きくすると粗くなることがあります。拡大して使う図は、線がぼやけない SVG で書き出すか、A3 の印刷を使ってください。"}}]}</script>
+<style>.tsukaikata ol,.tsukaikata ul{margin:4px 0 14px;padding-left:1.5em}.tsukaikata li{margin:5px 0;line-height:1.75}</style>
 </head>
 <body>
 <style>
@@ -204,7 +205,7 @@ body{overflow:auto}
     <aside class="side right"><div class="props" id="props"></div></aside>
   </div>
 </div>
-<section class="about">
+<section class="tsukaikata about">
   <h1>ポンチ絵工房：製造業のポンチ絵を無料で描けるWebアプリ</h1>
   <p>ポンチ絵工房は、製造現場の説明図（ポンチ絵）や簡単な図面を、ブラウザだけで描ける無料のツールです。プレス機やロボット、コンベアなどの部品を並べ、矢印と吹き出しを足せば、改善提案や設備の配置の説明に使う図ができます。</p>
   <h2>使い方</h2>
@@ -223,12 +224,24 @@ body{overflow:auto}
     <li><b>書き出しと印刷</b>：PNG・SVG の画像にしたり、A4・A3 で印刷や PDF 保存ができます。</li>
   </ul>
   <p>図面の道具の使い方やキー操作は、<a href="guide.html">ポンチ絵工房の使い方</a>にまとめています。</p>
+  <h2>こんなときに便利</h2>
+  <ul>
+    <li><b>改善提案書に「前」と「後」を載せるとき</b>：いまの配置を描いてから部品を動かして、2枚の画像にします。文章では伝わりにくい歩く距離や持ち替えの回数も、矢印を引けばひと目で分かります。</li>
+    <li><b>設備の置き場所を相談するとき</b>：機械と作業者、台車の通り道を並べた図があると、打ち合わせで同じ場所を指しながら話せます。寸法線を入れておけば、通路幅の話もできます。</li>
+    <li><b>作業手順書や不具合の説明に絵が要るとき</b>：現場の写真を下に置き、注目してほしい所だけを丸や吹き出しで示します。背景が写り込んだ写真だけより、見る場所がはっきりします。</li>
+  </ul>
+  <h2>見やすく描くコツ</h2>
+  <p>1枚の図で伝えることは1つにします。部品は「方眼に吸着」をオンにしてそろえ、色は注目させたい所だけに使います。矢印は物の流れと人の動きで線の種類を変えると、読み違いが減ります。下書きらしさを出して意見をもらいたいときは「手描き風」に切り替えるのも手です。</p>
   <h2>よくある質問</h2>
   <dl>
     <dt>無料ですか？</dt><dd>無料です。会員登録もインストールもいりません。</dd>
     <dt>描いた図はどこに保存されますか？</dt><dd>使っているパソコンのブラウザの中に自動で保存され、サーバーには送られません。残したい図は「保存」でファイル（.json）にしてください。</dd>
     <dt>CAD の代わりになりますか？</dt><dd>打ち合わせや改善提案で使う説明図や、簡単な図面を手早く描くためのツールです。正式な製作図面は CAD で描いてください。</dd>
     <dt>スマートフォンでも使えますか？</dt><dd>表示はできますが、マウスとキーボードのあるパソコンで使うのがおすすめです。</dd>
+    <dt>描いた図をほかの人に直してもらえますか？</dt>
+    <dd>「保存」でできる .json ファイルを渡し、相手がポンチ絵工房の「開く」で読み込めば続きを描けます。見てもらうだけなら、画像か PDF で渡すほうが手軽です。</dd>
+    <dt>大きく印刷するとぼやけませんか？</dt>
+    <dd>PNG は大きくすると粗くなることがあります。拡大して使う図は、線がぼやけない SVG で書き出すか、A3 の印刷を使ってください。</dd>
   </dl>
 </section>
 <footer class="foot"><a href="https://hibitool.com/">日々のツール（hibitool.com）</a> ・ <a href="https://hibitool.com/yomimono/">読み物</a> ・ <a href="https://hibitool.com/about.html">運営者情報</a> ・ <a href="https://hibitool.com/contact.html">お問い合わせ</a> ・ <a href="https://hibitool.com/privacy.html">プライバシーポリシー</a><br>使い方：<a href="https://hibitool.com/guide/ponchie/">このツールの紹介</a> ・ 読み物：<a href="https://hibitool.com/yomimono/ponchie-kakikata/">伝わるポンチ絵の描き方</a></footer>
